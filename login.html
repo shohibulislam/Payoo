@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payoo | Log In</title>
+    <!-- tailwind css -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Outfit", sans-serif;
+      }
+    </style>
+  </head>
+  <body
+    class="h-[100dvh] flex flex-col justify-center items-center bg-[#F4F5F7] relative"
+  >
+  <h1 class="font-bold text-[44px] mb-10">Welcome to Payoo</h1>
+    <div
+      class="log-container bg-white rounded-[24px] min-w-[300px] md:min-w-[400px] relative"
+    >
+      <!-- <div
+        class="flex justify-center items-center absolute left-1/2 -translate-x-1/2 -translate-y-1/2 z-[-1]"
+      >
+        <img
+          src="/project/Payoo-MFS-Resources-main/assets/bg.png"
+          class="w-[300px] h-[280px] object-contain"
+        />
+        <img
+          src="/project/Payoo-MFS-Resources-main/assets/Group.png"
+          class="absolute left-1/2 -translate-x-1/2 -translate-y-1/2"
+        />
+      </div> -->
+      <form class="p-[32px] flex flex-col gap-[16px]">
+        <div class="flex flex-col gap-[12px]">
+          <label for="mobile" class="font-medium text-[16px] text-[#080808]"
+            >Mobile Number</label
+          >
+          <input
+            class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none"
+            type="tel"
+            id="number-input"
+            name="mobile"
+            placeholder="Enter your number"
+            required
+          />
+        </div>
+
+        <div class="flex flex-col gap-[12px]">
+          <label for="pin" class="font-medium text-[16px] text-[#080808]"
+            >4-Digit PIN</label
+          >
+          <input
+            class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none"
+            type="password"
+            placeholder="Enter 4 Digit Pin"
+            id="pin-input"
+            name="pin"
+            maxlength="4"
+            pattern="[0-9]{4}"
+            inputmode="numeric"
+            required
+          />
+        </div>
+
+        <div
+          id="msg-box"
+          class="text-center h-[25px] text-red-500 transition-opacity duration-200 ease-in-out"
+        ></div>
+
+        <div>
+          <button
+            id="login-btn"
+            type="submit"
+            class="w-full bg-[#0874F2] text-white font-medium text-[20px] py-[14px] px-[20px] rounded-[32px] cursor-pointer hover:bg-[#0875f2cb]"
+          >
+            Log In
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
