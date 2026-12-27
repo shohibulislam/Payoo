@@ -28,12 +28,12 @@
       }
     </style>
   </head>
-  <body class="bg-[#F4F5F7] md:px-5 md:pt-5 pb-5">
+  <body class="min-w-0 bg-[#F4F5F7] md:px-5 md:pt-5 pb-5">
     <section class="flex flex-col gap-[24px]">
       <nav
-        class="balance-section flex justify-between items-center p-5 md:mx-[32px] border-b border-[#08080820] md:rounded-[16px] bg-white"
+        class="balance-section flex justify-between items-center gap-3 p-4 sm:p-5 md:mx-[32px] border-b border-[#08080820] md:rounded-[16px] bg-white"
       >
-        <div class="balance-left flex items-center gap-[8px]">
+        <div class="balance-left flex min-w-0 items-center gap-[8px]">
           <a href="#"
             ><img
               src="Payoo-MFS-Resources-main/assets/Group.png"
@@ -41,7 +41,7 @@
           /></a>
 
           <div class="flex flex-col gap-[6px]">
-            <h1 class="font-extrabold text-[18px] text-[#080808]">
+            <h1 class="break-words font-extrabold text-[18px] text-[#080808]">
               BDT <span id="main-balance">0.00</span>
             </h1>
             <p class="text-[14px] text-[#080808] opacity-50">
@@ -59,7 +59,7 @@
       </nav>
 
       <div
-        class="welcome-msg p-5 mx-[32px] flex flex-col gap-[12px] text-center md:text-start bg-white rounded-[16px]"
+        class="welcome-msg p-4 sm:p-5 mx-4 md:mx-[32px] flex flex-col gap-[12px] text-center md:text-start bg-white rounded-[16px]"
       >
         <h1 class="text-[24px] font-bold">🔥 Welcome to Payoo</h1>
         <p class="text-[16px] leading-[26px] text-[#08080890]">
@@ -69,15 +69,15 @@
       </div>
 
       <div
-        class="option-section px-5 py-5 pb-7 w-fit mx-auto bg-white border border-[#08080820] rounded-[24px]"
+        class="option-section mx-4 sm:mx-auto p-3 md:p-5 w-auto sm:w-fit max-w-[600px] bg-white border border-[#08080820] rounded-[24px]"
       >
         <div
-          class="grid grid-cols-2 md:grid-cols-3 gap-[20px] max-w-[320px] md:max-w-[510px] mx-auto"
+          class="grid grid-cols-2 sm:grid-cols-3 gap-3 md:gap-5 w-full sm:max-w-[510px] mx-auto"
         >
           <div
             id="add-money"
             data-payoo-section="addMoney-option-section"
-            class="py-[30px] px-[10px] w-[150px] font-medium border-3 border-[#08080810] rounded-[16px] flex flex-col items-center justify-center gap-[8px] cursor-pointer transition-colors duration-200 hover:border-blue-500 hover:text-blue-500"
+            class="py-5 sm:py-[30px] px-2 sm:px-[10px] w-full min-w-0 font-medium border border-[#08080810] rounded-[16px] flex flex-col items-center justify-center gap-[8px] text-center cursor-pointer transition-colors duration-200 hover:border-blue-500 hover:text-blue-500"
           >
             <img
               src="Payoo-MFS-Resources-main/assets/wallet1.png"
@@ -89,7 +89,7 @@
           <div
             id="cashout"
             data-payoo-section="cashout-option-section"
-            class="py-[30px] px-[10px] w-[150px] font-medium border-3 border-[#08080810] rounded-[16px] flex flex-col items-center justify-center gap-[8px] cursor-pointer transition-colors duration-200 hover:border-blue-500 hover:text-blue-500"
+            class="py-5 sm:py-[30px] px-2 sm:px-[10px] w-full min-w-0 font-medium border border-[#08080810] rounded-[16px] flex flex-col items-center justify-center gap-[8px] text-center cursor-pointer transition-colors duration-200 hover:border-blue-500 hover:text-blue-500"
           >
             <img
               src="Payoo-MFS-Resources-main/assets/send1.png"
@@ -101,7 +101,7 @@
           <div
             id="transfer-money"
             data-payoo-section="transfer-option-section"
-            class="py-[30px] px-[10px] w-[150px] font-medium border-3 border-[#08080810] rounded-[16px] flex flex-col items-center justify-center gap-[8px] cursor-pointer transition-colors duration-200 hover:border-blue-500 hover:text-blue-500"
+            class="py-5 sm:py-[30px] px-2 sm:px-[10px] w-full min-w-0 font-medium border border-[#08080810] rounded-[16px] flex flex-col items-center justify-center gap-[8px] text-center cursor-pointer transition-colors duration-200 hover:border-blue-500 hover:text-blue-500"
           >
             <img
               src="Payoo-MFS-Resources-main/assets/money1.png"
@@ -113,7 +113,7 @@
           <div
             id="get-bonus"
             data-payoo-section="bonus-option-section"
-            class="py-[30px] px-[10px] w-[150px] font-medium border-3 border-[#08080810] rounded-[16px] flex flex-col items-center justify-center gap-[8px] cursor-pointer transition-colors duration-200 hover:border-blue-500 hover:text-blue-500"
+            class="py-5 sm:py-[30px] px-2 sm:px-[10px] w-full min-w-0 font-medium border border-[#08080810] rounded-[16px] flex flex-col items-center justify-center gap-[8px] text-center cursor-pointer transition-colors duration-200 hover:border-blue-500 hover:text-blue-500"
           >
             <img
               src="Payoo-MFS-Resources-main/assets/bonus1.png"
@@ -125,7 +125,7 @@
           <div
             id="pay-bill"
             data-payoo-section="bill-option-section"
-            class="py-[30px] px-[10px] w-[150px] font-medium border-3 border-[#08080810] rounded-[16px] flex flex-col items-center justify-center gap-[8px] cursor-pointer transition-colors duration-200 hover:border-blue-500 hover:text-blue-500"
+            class="py-5 sm:py-[30px] px-2 sm:px-[10px] w-full min-w-0 font-medium border border-[#08080810] rounded-[16px] flex flex-col items-center justify-center gap-[8px] text-center cursor-pointer transition-colors duration-200 hover:border-blue-500 hover:text-blue-500"
           >
             <img
               src="Payoo-MFS-Resources-main/assets/purse1.png"
@@ -137,7 +137,7 @@
           <div
             id="transactions"
             data-payoo-section="transactions-option-section"
-            class="py-[30px] px-[10px] w-[150px] font-medium border-3 border-[#08080810] rounded-[16px] flex flex-col items-center justify-center gap-[8px] cursor-pointer transition-colors duration-200 hover:border-blue-500 hover:text-blue-500"
+            class="py-5 sm:py-[30px] px-2 sm:px-[10px] w-full min-w-0 font-medium border border-[#08080810] rounded-[16px] flex flex-col items-center justify-center gap-[8px] text-center cursor-pointer transition-colors duration-200 hover:border-blue-500 hover:text-blue-500"
           >
             <img
               src="Payoo-MFS-Resources-main/assets/transaction1.png"
@@ -150,17 +150,25 @@
     </section>
 
     <!-- add money -->
-    <section id="addMoney-option-section" class="px-5 md:px-16 py-5 hidden">
+    <section
+      id="addMoney-option-section"
+      class="px-4 sm:px-5 md:px-16 py-5 hidden"
+    >
       <div class="flex flex-col gap-[16px]">
         <h1 class="font-semibold text-[18px]">Add Money</h1>
-        <form id="add-money-form" class="p-[32px] bg-white rounded-[24px] flex flex-col gap-[16px]">
+        <form
+          id="add-money-form"
+          class="p-5 sm:p-8 bg-white rounded-[24px] flex flex-col gap-[16px]"
+        >
           <div class="flex flex-col gap-[12px]">
-            <label for="bank" class="font-medium text-[16px] text-[#08080890]"
+            <label
+              for="bank-select"
+              class="font-medium text-[16px] text-[#08080890]"
               >Select A Bank</label
             >
             <div class="relative flex items-center">
               <select
-                class="w-full bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none cursor-pointer appearance-none"
+                class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none cursor-pointer appearance-none"
                 id="bank-select"
                 name="bank"
                 required
@@ -194,12 +202,12 @@
 
           <div class="flex flex-col gap-[12px]">
             <label
-              for="bank-account"
+              for="account-input"
               class="font-medium text-[16px] text-[#08080890]"
               >Bank Account Number</label
             >
             <input
-              class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none"
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
               type="tel"
               id="account-input"
               name="bank-account"
@@ -210,25 +218,31 @@
           </div>
 
           <div class="flex flex-col gap-[12px]">
-            <label for="amount" class="font-medium text-[16px] text-[#08080890]"
+            <label
+              for="amount-input"
+              class="font-medium text-[16px] text-[#08080890]"
               >Amount to Add</label
             >
             <input
-              class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none"
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
               type="number"
               id="amount-input"
               name="amount"
-              placeholder="Add amount to withdraw"
+              min="0.01"
+              step="0.01"
+              placeholder="Enter amount to add"
               required
             />
           </div>
 
           <div class="flex flex-col gap-[12px]">
-            <label for="pin" class="font-medium text-[16px] text-[#08080890]"
+            <label
+              for="add-money-pin-input"
+              class="font-medium text-[16px] text-[#08080890]"
               >PIN Number</label
             >
             <input
-              class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none"
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
               type="password"
               placeholder="Enter 4 digit pin number"
               id="add-money-pin-input"
@@ -242,7 +256,8 @@
 
           <div
             id="addMoney-msg-box"
-            class="text-center h-[45px] text-red-500 transition-opacity duration-200 ease-in-out"
+            class="text-center min-h-[45px] py-1 flex justify-center items-center text-red-500 transition-opacity duration-200 ease-in-out"
+            aria-live="polite"
           ></div>
 
           <div>
@@ -259,18 +274,24 @@
     </section>
 
     <!-- cash out -->
-    <section id="cashout-option-section" class="px-5 md:px-16 py-5 hidden">
+    <section
+      id="cashout-option-section"
+      class="px-4 sm:px-5 md:px-16 py-5 hidden"
+    >
       <div class="flex flex-col gap-[16px]">
         <h1 class="font-semibold text-[18px]">Cash Out</h1>
-        <form id="cashout-form" class="p-[32px] bg-white rounded-[24px] flex flex-col gap-[16px]">
+        <form
+          id="cashout-form"
+          class="p-5 sm:p-8 bg-white rounded-[24px] flex flex-col gap-[16px]"
+        >
           <div class="flex flex-col gap-[12px]">
             <label
-              for="agent-number"
+              for="agent-input"
               class="font-medium text-[16px] text-[#08080890]"
               >Agent Number</label
             >
             <input
-              class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none"
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
               type="tel"
               id="agent-input"
               name="agent-number"
@@ -281,25 +302,31 @@
           </div>
 
           <div class="flex flex-col gap-[12px]">
-            <label for="amount" class="font-medium text-[16px] text-[#08080890]"
+            <label
+              for="cashout-amount-input"
+              class="font-medium text-[16px] text-[#08080890]"
               >Amount</label
             >
             <input
-              class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none"
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
               type="number"
               id="cashout-amount-input"
               name="cashout-amount"
+              min="0.01"
+              step="0.01"
               placeholder="Enter amount to withdraw"
               required
             />
           </div>
 
           <div class="flex flex-col gap-[12px]">
-            <label for="pin" class="font-medium text-[16px] text-[#08080890]"
+            <label
+              for="cashout-pin-input"
+              class="font-medium text-[16px] text-[#08080890]"
               >PIN Number</label
             >
             <input
-              class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none"
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
               type="password"
               placeholder="Enter 4 digit pin number"
               id="cashout-pin-input"
@@ -313,7 +340,8 @@
 
           <div
             id="cashout-msg-box"
-            class="text-center h-[45px] text-red-500 transition-opacity duration-200 ease-in-out"
+            class="text-center min-h-[45px] py-1 flex justify-center items-center text-red-500 transition-opacity duration-200 ease-in-out"
+            aria-live="polite"
           ></div>
 
           <div>
@@ -330,18 +358,24 @@
     </section>
 
     <!-- transfer money -->
-    <section id="transfer-option-section" class="px-5 md:px-16 py-5 hidden">
+    <section
+      id="transfer-option-section"
+      class="px-4 sm:px-5 md:px-16 py-5 hidden"
+    >
       <div class="flex flex-col gap-[16px]">
         <h1 class="font-semibold text-[18px]">Transfer Money</h1>
-        <form id="transfer-form" class="p-[32px] bg-white rounded-[24px] flex flex-col gap-[16px]">
+        <form
+          id="transfer-form"
+          class="p-5 sm:p-8 bg-white rounded-[24px] flex flex-col gap-[16px]"
+        >
           <div class="flex flex-col gap-[12px]">
             <label
-              for="user-number"
+              for="user-number-input"
               class="font-medium text-[16px] text-[#08080890]"
               >User Account Number</label
             >
             <input
-              class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none"
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
               type="tel"
               id="user-number-input"
               name="user-number"
@@ -352,25 +386,31 @@
           </div>
 
           <div class="flex flex-col gap-[12px]">
-            <label for="amount" class="font-medium text-[16px] text-[#08080890]"
+            <label
+              for="transfer-amount-input"
+              class="font-medium text-[16px] text-[#08080890]"
               >Amount</label
             >
             <input
-              class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none"
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
               type="number"
               id="transfer-amount-input"
               name="transfer-amount"
+              min="0.01"
+              step="0.01"
               placeholder="Enter amount to transfer"
               required
             />
           </div>
 
           <div class="flex flex-col gap-[12px]">
-            <label for="pin" class="font-medium text-[16px] text-[#08080890]"
+            <label
+              for="transfer-pin-input"
+              class="font-medium text-[16px] text-[#08080890]"
               >PIN Number</label
             >
             <input
-              class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none"
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
               type="password"
               placeholder="Enter 4 digit pin number"
               id="transfer-pin-input"
@@ -384,7 +424,8 @@
 
           <div
             id="transfer-msg-box"
-            class="text-center h-[45px] text-red-500 transition-opacity duration-200 ease-in-out"
+            class="text-center min-h-[45px] py-1 flex justify-center items-center text-red-500 transition-opacity duration-200 ease-in-out"
+            aria-live="polite"
           ></div>
 
           <div>
@@ -401,29 +442,70 @@
     </section>
 
     <!-- bonus -->
-    <section id="bonus-option-section" class="px-5 md:px-16 py-5 hidden">
+    <section
+      id="bonus-option-section"
+      class="px-4 sm:px-5 md:px-16 py-5 hidden"
+    >
       <div class="flex flex-col gap-[16px]">
         <h2 class="font-semibold text-[18px]">Get Bonus</h2>
-        <form id="bonus-form" class="p-[32px] bg-white rounded-[24px] flex flex-col gap-[16px]">
-          <p class="text-sm text-[#08080890]">Try a demo bonus code: PAYOO100 or WELCOME50. Each code can be redeemed once.</p>
+        <form
+          id="bonus-form"
+          class="p-5 sm:p-8 bg-white rounded-[24px] flex flex-col gap-[16px]"
+        >
+          <p class="text-sm text-[#08080890]">
+            Try a demo bonus code: PAYOO100 or WELCOME50. Each code can be
+            redeemed once.
+          </p>
           <div class="flex flex-col gap-[12px]">
-            <label for="bonus-code-input" class="font-medium text-[16px] text-[#08080890]">Bonus Code</label>
-            <input class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none uppercase" type="text" id="bonus-code-input" name="bonus-code" placeholder="Enter bonus code" required />
+            <label
+              for="bonus-code-input"
+              class="font-medium text-[16px] text-[#08080890]"
+              >Bonus Code</label
+            >
+            <input
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none uppercase"
+              type="text"
+              id="bonus-code-input"
+              name="bonus-code"
+              placeholder="Enter bonus code"
+              required
+            />
           </div>
-          <div id="bonus-msg-box" class="text-center min-h-[25px] text-red-500" aria-live="polite"></div>
-          <button type="submit" class="w-full bg-[#0874F2] text-white font-medium text-[20px] py-[14px] px-[20px] rounded-[32px] cursor-pointer hover:bg-[#1A82FF]">Claim Bonus</button>
+          <div
+            id="bonus-msg-box"
+            class="text-center min-h-[25px] flex justify-center items-center text-red-500"
+            aria-live="polite"
+          ></div>
+          <button
+            type="submit"
+            class="w-full bg-[#0874F2] text-white font-medium text-[20px] py-[14px] px-[20px] rounded-[32px] cursor-pointer hover:bg-[#1A82FF]"
+          >
+            Claim Bonus
+          </button>
         </form>
       </div>
     </section>
 
     <!-- pay bill -->
-    <section id="bill-option-section" class="px-5 md:px-16 py-5 hidden">
+    <section id="bill-option-section" class="px-4 sm:px-5 md:px-16 py-5 hidden">
       <div class="flex flex-col gap-[16px]">
         <h2 class="font-semibold text-[18px]">Pay Bill</h2>
-        <form id="pay-bill-form" class="p-[32px] bg-white rounded-[24px] flex flex-col gap-[16px]">
+        <form
+          id="pay-bill-form"
+          class="p-5 sm:p-8 bg-white rounded-[24px] flex flex-col gap-[16px]"
+        >
           <div class="flex flex-col gap-[12px]">
-            <label for="bill-provider" class="font-medium text-[16px] text-[#08080890]">Bill Type</label>
-            <select class="w-full bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none" id="bill-provider" name="provider" required>
+            <label
+              for="bill-provider"
+              class="font-medium text-[16px] text-[#08080890]"
+              >Bill Type</label
+            >
+            <select
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
+              id="bill-provider"
+              name="provider"
+              required
+            >
               <option value="" disabled selected>Select bill type</option>
               <option value="Electricity">Electricity</option>
               <option value="Gas">Gas</option>
@@ -433,30 +515,88 @@
             </select>
           </div>
           <div class="flex flex-col gap-[12px]">
-            <label for="bill-account-input" class="font-medium text-[16px] text-[#08080890]">Account Number</label>
-            <input class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none" type="text" id="bill-account-input" name="account-number" inputmode="numeric" maxlength="20" placeholder="Enter 5 to 20 digit account number" required />
+            <label
+              for="bill-account-input"
+              class="font-medium text-[16px] text-[#08080890]"
+              >Account Number</label
+            >
+            <input
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
+              type="text"
+              id="bill-account-input"
+              name="account-number"
+              inputmode="numeric"
+              maxlength="20"
+              placeholder="Enter 5 to 20 digit account number"
+              required
+            />
           </div>
           <div class="flex flex-col gap-[12px]">
-            <label for="bill-amount-input" class="font-medium text-[16px] text-[#08080890]">Amount</label>
-            <input class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none" type="number" id="bill-amount-input" name="amount" min="0.01" step="0.01" placeholder="Enter bill amount" required />
+            <label
+              for="bill-amount-input"
+              class="font-medium text-[16px] text-[#08080890]"
+              >Amount</label
+            >
+            <input
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
+              type="number"
+              id="bill-amount-input"
+              name="amount"
+              min="0.01"
+              step="0.01"
+              placeholder="Enter bill amount"
+              required
+            />
           </div>
           <div class="flex flex-col gap-[12px]">
-            <label for="bill-pin-input" class="font-medium text-[16px] text-[#08080890]">PIN Number</label>
-            <input class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none" type="password" id="bill-pin-input" name="pin" maxlength="4" pattern="[0-9]{4}" inputmode="numeric" placeholder="Enter 4 digit PIN" required />
+            <label
+              for="bill-pin-input"
+              class="font-medium text-[16px] text-[#08080890]"
+              >PIN Number</label
+            >
+            <input
+              class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
+              type="password"
+              id="bill-pin-input"
+              name="pin"
+              maxlength="4"
+              pattern="[0-9]{4}"
+              inputmode="numeric"
+              placeholder="Enter 4 digit PIN"
+              required
+            />
           </div>
-          <div id="bill-msg-box" class="text-center min-h-[25px] text-red-500" aria-live="polite"></div>
-          <button type="submit" class="w-full bg-[#0874F2] text-white font-medium text-[20px] py-[14px] px-[20px] rounded-[32px] cursor-pointer hover:bg-[#1A82FF]">Pay Bill</button>
+          <div
+            id="bill-msg-box"
+            class="text-center min-h-[25px] flex justify-center items-center text-red-500"
+            aria-live="polite"
+          ></div>
+          <button
+            type="submit"
+            class="w-full bg-[#0874F2] text-white font-medium text-[20px] py-[14px] px-[20px] rounded-[32px] cursor-pointer hover:bg-[#1A82FF]"
+          >
+            Pay Bill
+          </button>
         </form>
       </div>
     </section>
 
     <!-- transactions -->
-    <section id="transactions-option-section" class="px-5 md:px-16 py-5 hidden">
+    <section
+      id="transactions-option-section"
+      class="px-4 sm:px-5 md:px-16 py-5 hidden"
+    >
       <div class="flex flex-col gap-[16px]">
         <h2 class="font-semibold text-[18px]">Recent Transactions</h2>
         <div class="bg-white rounded-[24px] p-5 md:p-[32px]">
-          <p id="transaction-empty" class="text-center text-[#08080880] py-6">No transactions yet.</p>
-          <ul id="transaction-list" class="flex flex-col gap-3" aria-live="polite"></ul>
+          <p id="transaction-empty" class="text-center text-[#08080880] py-6">
+            No transactions yet.
+          </p>
+          <ul
+            id="transaction-list"
+            class="flex flex-col gap-3"
+            aria-live="polite"
+          ></ul>
         </div>
       </div>
     </section>

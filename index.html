@@ -21,31 +21,21 @@
     </style>
   </head>
   <body
-    class="h-[100dvh] flex flex-col justify-center items-center bg-[#F4F5F7] relative"
+    class="min-h-[100dvh] px-4 py-8 flex flex-col justify-center items-center bg-[#F4F5F7] relative"
   >
-  <h1 class="font-bold text-[44px] mb-10">Welcome to Payoo</h1>
+    <h1 class="text-center font-bold text-[32px] sm:text-[44px] mb-6 sm:mb-10">
+      Welcome to Payoo
+    </h1>
     <div
-      class="log-container bg-white rounded-[24px] min-w-[300px] md:min-w-[400px] relative"
+      class="log-container w-full max-w-[400px] bg-white rounded-[24px] relative"
     >
-      <!-- <div
-        class="flex justify-center items-center absolute left-1/2 -translate-x-1/2 -translate-y-1/2 z-[-1]"
-      >
-        <img
-          src="/project/Payoo-MFS-Resources-main/assets/bg.png"
-          class="w-[300px] h-[280px] object-contain"
-        />
-        <img
-          src="/project/Payoo-MFS-Resources-main/assets/Group.png"
-          class="absolute left-1/2 -translate-x-1/2 -translate-y-1/2"
-        />
-      </div> -->
-      <form class="p-[32px] flex flex-col gap-[16px]">
+      <form class="p-5 sm:p-8 flex flex-col gap-[16px]">
         <div class="flex flex-col gap-[12px]">
-          <label for="mobile" class="font-medium text-[16px] text-[#080808]"
+          <label for="number-input" class="font-medium text-[16px] text-[#080808]"
             >Mobile Number</label
           >
           <input
-            class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none"
+            class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
             type="tel"
             id="number-input"
             name="mobile"
@@ -55,11 +45,11 @@
         </div>
 
         <div class="flex flex-col gap-[12px]">
-          <label for="pin" class="font-medium text-[16px] text-[#080808]"
+          <label for="pin-input" class="font-medium text-[16px] text-[#080808]"
             >4-Digit PIN</label
           >
           <input
-            class="bg-[#F4F5F7] py-[16px] px-[20px] rounded-[32px] outline-none"
+            class="w-full min-w-0 bg-[#F4F5F7] py-[16px] px-4 sm:px-5 rounded-[32px] outline-none"
             type="password"
             placeholder="Enter 4 Digit Pin"
             id="pin-input"
